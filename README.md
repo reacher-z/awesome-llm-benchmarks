@@ -140,6 +140,10 @@ Hugging Face官方推出的开放Benchmark汇总，可以按语言、标签浏�
 
   腾讯推出的首个用于评估 LLM 生成视觉产物的自动化多模态评估基准，它能够渲染动态输出，并借助由细粒度检查清单指导的 MLLM 评估器，对保真度和交互性进行评估。包含 1,825 个高质量且具有挑战性的查询，分为九个不同类别：游戏开发、SVG 生成、Web 应用、模拟、数据科学、管理系统、多媒体编辑、快速工具和其他类别。将 ArtifactsBench 的创建组织为八个阶段的流程：提取与过滤、人工与 LLM 驱动的重写与润色、分类与难度筛选、小样本标注、检查清单生成、模型生成、人工 QA 检查与质量控制，以及最终数据整合。
 
+- StructEval（[TMLR 论文](https://openreview.net/forum?id=buDwV7LUA7)，[代码](https://github.com/TIGER-AI-Lab/StructEval)，[项目主页](https://tiger-ai-lab.github.io/StructEval/)）
+
+  面向大语言模型结构化输出生成与格式转换的基准，包含 2,035 个样例、18 种文本及可渲染格式和 44 种任务类型。StructEval-T 覆盖 JSON、XML、YAML、CSV、TOML 等文本格式，并以可解析性与路径规则评估结构正确性；StructEval-V 覆盖 HTML、React、SVG、LaTeX、Markdown、Mermaid、TikZ、Matplotlib、Canvas、Vega、Typst 等可渲染输出，通过可渲染性、关键词匹配和 VQA 指标评估结果。
+
 - SWE‑Dev（[DorothyDUUU/SWE-Dev: Official code space for "SWE-Dev: Evaluating and Training Autonomous Feature-Driven Software Development"](https://github.com/DorothyDUUU/SWE-Dev)）
 
   首个面向功能驱动开发（FDD）的大规模基准与训练语料库——FDD 是向现有代码库添加新功能的实际任务。
