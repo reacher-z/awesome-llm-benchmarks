@@ -173,6 +173,17 @@ Approximate scores on key benchmarks for frontier models. Scores reflect publicl
 
 ---
 
+## Agent / Web Interaction 评测
+
+### ClawBench
+
+ClawBench evaluates browser and computer-use agents on everyday tasks performed on live websites. It provides a public paper, project page, task dataset, and replayable execution traces.
+
+- [Paper](https://arxiv.org/abs/2604.08523)
+- [Code](https://github.com/reacher-z/ClawBench)
+- [Project page](https://claw-bench.com)
+- [Task dataset](https://huggingface.co/datasets/NAIL-Group/ClawBench)
+
 ## Contributing
 
 Contributions welcome! Please read the [contributing guidelines](CONTRIBUTING.md) first.
