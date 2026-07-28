@@ -268,6 +268,12 @@ Vassil Panayotov, Guoguo Chen, Daniel Povey, and Sanjeev Khudanpur. Librispeech:
 
 Changhan Wang, Anne Wu, and Juan Pino. Covost 2 and massively multilingual speech-to-text translation. arXiv preprint arXiv:2007.10310, 2020.
 
+## 智能体与计算机使用Agent and Computer-Use评测
+
+### ClawBench
+
+[ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) is a live-web benchmark for browser and computer-use agents. It evaluates 283 real-world tasks across 163 websites with request interception and layered execution evidence, including browser actions, screenshots, recordings, HTTP requests, and agent messages. See the [paper](https://arxiv.org/abs/2604.08523) and [project page](https://claw-bench.com).
+
 ##  编码Coding评测数据集
 
 ### MBPP
